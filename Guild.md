@@ -5,11 +5,11 @@ A 'guild' is Discord's name for server.
 
 > Also see:
 >
-- [Guild Bans](Guild/Bans.md)
-- [Guild Channels](Guild/Channels.md)
-- [Guild Invites](Guild/Invites.md)
-- [Guild Members](Guild/Members.md)
-- [Guild Roles](Guild/Roles.md)
+- [Guild Bans]((Guild)-Bans)
+- [Guild Channels]((Guild)-Channels)
+- [Guild Invites]((Guild)-Invites)
+- [Guild Members]((Guild)-Members)
+- [Guild Roles]((Guild)-Roles)
 >
 
 #### Create Guild
