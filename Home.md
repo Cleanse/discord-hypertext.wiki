@@ -24,3 +24,6 @@ Here is a list of APIs available:
 Helper Documentation:
 * [Colors]((Helpers)-Colors)
 * [Permissions]((Helpers)-Permissions)
+
+Examples:
+* [Basic Example]((Examples)-Basic)
