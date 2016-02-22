@@ -1,5 +1,5 @@
 ### Invite API
-[Back to main Readme](README.md)
+[Back to main Docs](Home)
 
 #### Accept Guild Invite
 
