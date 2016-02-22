@@ -1,3 +1,4 @@
+```php
 <?php
 /*
  * This file is part of cleanse/discord-hypertext package.
@@ -19,3 +20,4 @@ $password = getenv('DISCORD_PASSWORD');
 $discord = new Discord($email_address, $password, $token = null);
 //Cache this for your next queries, pass it as the third argument
 $cachedToken = $discord->token();
+```
