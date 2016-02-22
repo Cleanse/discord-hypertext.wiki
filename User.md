@@ -1,5 +1,5 @@
 ### User API
-[Back to main Readme](README.md)
+[Back to main Docs](Home)
 
 #### Edit Your Profile
 
