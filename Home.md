@@ -12,7 +12,7 @@ Here is a list of APIs available:
   * [Permissions]((Channel)-Permissions)
 * [Gateway](Gateway)
 * [Guild](Guild)
-  * [Bans](Guild/Bans)
+  * [Bans]((Guild)-Bans)
   * [Channels]((Guild)-Channels)
   * [Invites]((Guild)-Invites)
   * [Members]((Guild)-Members)
