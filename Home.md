@@ -1,5 +1,5 @@
 Welcome to the discord-hypertext wiki!
-I (Hackzzila) will port the docs to here sometime
+The initial docs were made by Cleanse, Hackzzila ported them over to the wiki (I just had to credit myself :P) 
 
 ## Navigation
 
