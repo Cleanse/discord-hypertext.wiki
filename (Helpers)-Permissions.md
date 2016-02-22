@@ -1,5 +1,5 @@
 ### Permissions Helper
-[Back to Helpers](../Helpers.md)
+[Back to Helpers](Helpers)
 
 ```php
 use Discord\Helpers\Permissions;
