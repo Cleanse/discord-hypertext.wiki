@@ -3,9 +3,9 @@
 
 > Also see:
 >
-- [Channel Invites](C(hannel)-Invites.md)
-- [Channel Messages]((Channel)-Messages.md)
-- [Channel Permissions]((Channel)-Permissions.md)
+- [Channel Invites](C(hannel)-Invites)
+- [Channel Messages]((Channel)-Messages)
+- [Channel Permissions]((Channel)-Permissions)
 >
 
 #### Create Channel
