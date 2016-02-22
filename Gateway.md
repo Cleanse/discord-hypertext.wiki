@@ -1,5 +1,5 @@
 ### Gateway
-[Back to main Readme](README.md)
+[Back to main Docs](Home)
 
 #### Show Discord Gateway
 
