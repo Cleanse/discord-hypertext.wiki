@@ -1,5 +1,5 @@
 ### Channel Messages API
-[Back to the Channel API](../Channel.md)
+[Back to the Channel API](Channel)
 
 #### Create Channel Message
 
