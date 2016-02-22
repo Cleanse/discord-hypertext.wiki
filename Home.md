@@ -5,7 +5,7 @@ I (Hackzzila) will port the docs to here sometime
 
 Here is a list of APIs available:
 
-* [Authentication](Authentication.md)
+* [Authentication](Authentication)
 * [Channel](Channel.md)
   * [Invites](Channel/Invites.md)
   * [Messages](Channel/Messages.md)
