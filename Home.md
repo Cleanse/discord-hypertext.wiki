@@ -22,5 +22,5 @@ Here is a list of APIs available:
 * [User](User)
 
 Helper Documentation:
-* [Colors](Helpers/Colors.md)
-* [Permissions](Helpers/Permissions.md)
+* [Colors](Helpers/Colors)
+* [Permissions](Helpers/Permissions)
