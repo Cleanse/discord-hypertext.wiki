@@ -1,5 +1,7 @@
-Welcome to the discord-hypertext wiki!
-The initial docs were made by Cleanse, Hackzzila ported them over to the wiki (I just had to credit myself :P) 
+Welcome to the discord-hypertext wiki! <br>
+The initial docs were made by Cleanse, Hackzzila ported them over to the wiki (I just had to credit myself :P)
+
+[Original Docs](https://github.com/Hackzzila/discord-hypertext-docs) 
 
 ## Navigation
 
